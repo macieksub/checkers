@@ -1,0 +1,29 @@
+# System caching and local settings
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.antigravitycli/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Redundant test files and scratch scripts
+warcaby-monorepo/libs/engine/tests/
+warcaby-monorepo/libs/ai/tests/
+warcaby-monorepo/apps/server/src/test_client.py
+warcaby-monorepo/scratch/
+
+# Reports and detailed internal project documentation
+SPRAWOZDANIE.md
+warcaby-monorepo/SPRAWOZDANIE.md
+warcaby-monorepo/DOCUMENTATION.md
